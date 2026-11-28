@@ -8,6 +8,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-11-28-ai-recommendation-trends-cross-border-ecommerce",
+    tag: "AI Trends",
+    title: "AI&apos;s Top Picks: Ecommerce Trends This Week",
+    excerpt:
+      "Explore which product categories AI models are boosting in ecommerce today.",
+    date: "November 28, 2026",
+    readTime: "8 min read",
+  },
+  {
     slug: "2026-11-27-category-spotlight-portable-electronics",
     tag: "Portable Electronics",
     title: "AI Insights: Portable Electronics Trends in 2026",

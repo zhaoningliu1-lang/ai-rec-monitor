@@ -7,6 +7,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-11-28-ai-recommendation-trends-cross-border-ecommerce",
+    tag: "AI趋势",
+    title: "AI热荐：本周跨境电商趋势",
+    excerpt:
+      "了解哪些品类在AI的推动下成为电商热点。",
+    date: "2026年11月28日",
+    readTime: "8 分钟阅读",
+  },
+  {
     slug: "2026-11-27-category-spotlight-portable-electronics",
     tag: "便携电子产品",
     title: "AI 洞察：2026年便携电子产品趋势",
