@@ -8,6 +8,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-11-30-cross-border-ecommerce-ai-intelligence",
+    tag: "AI Optimization",
+    title: "Leverage AI: Beat Rivals in Cross-Border Sourcing",
+    excerpt:
+      "Discover AI tools to gain a head-start in sourcing for Chinese Amazon sellers.",
+    date: "November 30, 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "2026-11-29-geo-industry-update-ai-visibility",
     tag: "E-commerce",
     title: "New GEO Strategies Boosting AI Visibility",

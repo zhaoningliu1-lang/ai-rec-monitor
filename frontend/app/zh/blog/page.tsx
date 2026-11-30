@@ -7,6 +7,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-11-30-cross-border-ecommerce-ai-intelligence",
+    tag: "AI优化",
+    title: "利用AI：抢在竞争对手之前跨境采购",
+    excerpt:
+      "发现AI工具如何助力中国亚马逊卖家抢占采购先机。",
+    date: "2026年11月30日",
+    readTime: "7 分钟阅读",
+  },
+  {
     slug: "2026-11-29-geo-industry-update-ai-visibility",
     tag: "电子商务",
     title: "提升AI可见性的新GEO策略",
