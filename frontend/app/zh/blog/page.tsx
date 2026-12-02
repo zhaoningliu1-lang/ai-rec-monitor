@@ -7,6 +7,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-12-02-ai-recommendation-trends",
+    tag: "AI趋势",
+    title: "AI推荐趋势：本周跨境电商热门品类",
+    excerpt:
+      "了解本周跨境电商中AI模型最推荐哪些产品类，以及品牌SOV数据的具体卖家影响。",
+    date: "2026年12月2日",
+    readTime: "6 分钟阅读",
+  },
+  {
     slug: "2026-11-30-cross-border-ecommerce-ai-intelligence",
     tag: "AI优化",
     title: "利用AI：抢在竞争对手之前跨境采购",

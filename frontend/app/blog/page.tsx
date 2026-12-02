@@ -8,6 +8,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-12-02-ai-recommendation-trends",
+    tag: "AI Trends",
+    title: "AI Recommendation Trends in eCommerce: Top Picks This Week",
+    excerpt:
+      "Discover which product categories AI models favor in cross-border e-commerce this week with actionable insights on brand SOV data.",
+    date: "December 2, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "2026-11-30-cross-border-ecommerce-ai-intelligence",
     tag: "AI Optimization",
     title: "Leverage AI: Beat Rivals in Cross-Border Sourcing",
