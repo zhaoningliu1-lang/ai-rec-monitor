@@ -8,6 +8,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-12-03-geo-industry-update",
+    tag: "SEO Strategies",
+    title: "New GEO Strategies Boost AI Visibility for Brands",
+    excerpt:
+      "Explore cutting-edge GEO strategies that enhance AI brand visibility.",
+    date: "December 3, 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "2026-12-02-ai-recommendation-trends",
     tag: "AI Trends",
     title: "AI Recommendation Trends in eCommerce: Top Picks This Week",
