@@ -8,6 +8,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-12-05-smart-home-ai-recommendations",
+    tag: "smart home",
+    title: "Smart Home: AI Recommendation Trends in 2026",
+    excerpt:
+      "Discover which smart home brands dominate AI citations and why.",
+    date: "December 5, 2026",
+    readTime: "5 min read",
+  },
+  {
     slug: "2026-12-04-cross-border-ai-intelligence",
     tag: "AI and E-commerce",
     title: "Leverage AI for Sourcing Edge in Cross-Border E-commerce",

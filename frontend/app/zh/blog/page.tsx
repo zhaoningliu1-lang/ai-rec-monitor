@@ -7,6 +7,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-12-05-smart-home-ai-recommendations",
+    tag: "智能家居",
+    title: "智能家居：2026年AI推荐趋势分析",
+    excerpt:
+      "了解哪些智能家居品牌主导AI引用以及原因。",
+    date: "2026年12月5日",
+    readTime: "5 分钟阅读",
+  },
+  {
     slug: "2026-12-04-cross-border-ai-intelligence",
     tag: "AI与电商",
     title: "利用AI获取跨境电商的采购优势",
