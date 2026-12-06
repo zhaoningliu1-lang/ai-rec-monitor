@@ -7,6 +7,15 @@ export const metadata = {
 
 const POSTS = [
   {
+    slug: "2026-12-06-ai-recommendation-trends",
+    tag: "AI趋势",
+    title: "AI趋势：跨境电商中最受欢迎的产品类别",
+    excerpt:
+      "了解AI推荐的产品类别及其对品牌的影响。",
+    date: "2026年12月6日",
+    readTime: "7 分钟阅读",
+  },
+  {
     slug: "2026-12-05-smart-home-ai-recommendations",
     tag: "智能家居",
     title: "智能家居：2026年AI推荐趋势分析",
