@@ -1,9 +1,6 @@
 name: Daily Blog Report
 
 on:
-  schedule:
-    # 6am UTC = 2pm Beijing = 11pm NY (previous day)
-    - cron: "0 6 * * *"
   workflow_dispatch: # Allow manual trigger from GitHub Actions UI
 
 permissions:
@@ -11,6 +8,8 @@ permissions:
 
 jobs:
   generate-blog:
+    # Temporarily paused pending editorial review.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
